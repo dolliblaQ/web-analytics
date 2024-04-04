@@ -405,3 +405,4 @@ DetectionPagevue_type_script_lang_ts.render = render
 /******/ });
 });
 //# sourceMappingURL=DevicesDetection.umd.js.map
+# updated 2024-04-04T19:43:12
